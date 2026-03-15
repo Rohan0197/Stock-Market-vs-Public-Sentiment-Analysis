@@ -1,0 +1,7 @@
+google-api-python-client
+python-dotenv
+yfinance
+transformers
+torch
+papaparse
+recharts
